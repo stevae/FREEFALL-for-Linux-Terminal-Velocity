@@ -1,5 +1,5 @@
 
-# Terminal Velocity
+# Freefall for Linux - Terminal Velocity
 
 A voice and screen agent for Linux, built on the Freefall skeleton (the open-source Skydive-style computer-use agent). Tested on CachyOS with KDE Plasma on Wayland.
 
